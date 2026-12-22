@@ -4,7 +4,8 @@ Cập nhật 22/12/2026. Quy định của các sàn thay đổi thường xuyê
 
 ## 1. Bắt buộc xong trước khi phát hành
 
-- [ ] **Xác nhận giấy phép tileset.** `game/assets/tiles.png` có vẻ là gói [Sokoban – Free Tileset](https://dani-maccari.itch.io/sokoban-tileset) của Dani Maccari: miễn phí, dùng thương mại được nếu ghi tên tác giả. Tên tác giả đã nằm trong màn hình *Cách chơi*. Cần đối chiếu file với trang gốc và lưu lại bản chụp giấy phép. Nếu nguồn khác, sửa dòng ghi công trong `game/index.html`.
+- [x] **Nguồn tileset.** `game/assets/tiles.png` là gói [Sokoban – Free Tileset](https://dani-maccari.itch.io/sokoban-tileset) của Dani Maccari, chủ dự án đã xác nhận. Gói miễn phí, dùng thương mại được với điều kiện ghi tên tác giả. Tên đã nằm trong màn hình *Cách chơi*: đừng xóa dòng đó, và ghi thêm trên trang bán.
+- [ ] **Lưu bằng chứng giấy phép.** Chụp lại trang itch.io của gói, phòng khi tác giả đổi điều khoản.
 - [ ] **Nối quảng cáo thật.** Hiện game chiếu "Quảng cáo thử nghiệm" 5 giây. Chỉ có một chỗ cần sửa: hàm `showRewardedAd()` trong `game/game.js`. Xem mục 2.
 - [ ] **Chính sách quyền riêng tư.** Mạng quảng cáo thu thập dữ liệu, nên cần một trang chính sách công khai và khai báo dữ liệu trên từng sàn. Người chơi ở châu Âu phải được hỏi đồng ý trước khi hiện quảng cáo.
 - [ ] **Tra tên "Crate Crew".** Tìm nhanh không thấy game trùng tên, nhưng chưa tra cơ sở dữ liệu nhãn hiệu. Không dùng chữ "Sokoban" trong tên: đó là [nhãn hiệu đã đăng ký của Falcon](https://en.wikipedia.org/wiki/Sokoban).
