@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crate Crew</title>
+<meta name="description" content="Push crates, pass them between robots, clear the yard.">
+<meta name="theme-color" content="#f0a53b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg hidden><symbol id="star" viewBox="0 0 9 9"><path d="M4 0h1v1h1v2h3v1h-1v1h-1v2h1v2h-2v-1h-1v-1h-1v1h-1v1h-2v-2h1v-2h-1v-1h-1v-1h3v-2h1z"/></symbol></svg>
+
+<main id="game" hidden>
+  <header>
+    <button id="menu" data-t="levels"></button>
+    <h1 id="name"></h1>
+    <p id="count" aria-live="off"></p>
+  </header>
+  <canvas id="board" tabindex="-1"></canvas>
+  <p id="tip" role="status"></p>
+  <footer>
+    <div id="robots" role="group"></div>
+    <div id="tools">
+      <button id="undo" data-t="undo"></button>
+      <button id="restart" data-t="restart"></button>
+      <button id="solve"></button>
+    </div>
+  </footer>
+</main>
+
+<main id="home">
+  <canvas id="hero" width="208" height="76" role="img" aria-label="Crate Crew"></canvas>
+  <h1 class="logo">Crate Crew</h1>
+  <p id="pitch" data-t="pitch"></p>
+  <nav>
+    <button id="play" class="big"></button>
+    <button id="help" data-t="help"></button>
+    <button id="sound"></button>
+    <button id="lang"></button>
+  </nav>
+  <div id="list"></div>
+</main>
+
+<dialog id="win">
+  <h2 data-t="cleared"></h2>
+  <div id="stars" class="stars"></div>
+  <p id="result"></p>
+  <div class="row">
+    <button id="next" class="big" autofocus></button>
+    <button id="again" data-t="again"></button>
+    <button id="tolist" data-t="levels"></button>
+  </div>
+</dialog>
+
+<dialog id="offer">
+  <h2 data-t="offer"></h2>
+  <p data-t="offerText"></p>
+  <form method="dialog" class="row"><button value="yes" class="big" data-t="watch"></button><button value="no" data-t="no"></button></form>
+</dialog>
+
+<dialog id="ad">
+  <h2 data-t="testAd"></h2>
+  <p data-t="testAdText"></p>
+  <form method="dialog" class="row"><button value="yes" class="big" id="claim"></button></form>
+</dialog>
+
+<dialog id="about">
+  <h2 data-t="help"></h2>
+  <ul id="rules"></ul>
+  <h3 data-t="credits"></h3>
+  <p class="small">Tileset: <b>Dani Maccari</b> – Sokoban Free Tileset (dani-maccari.itch.io)<br>
+  Font: <b>Handjet</b> – The Handjet Project Authors, SIL OFL 1.1</p>
+  <form method="dialog"><button class="big" data-t="close"></button></form>
+</dialog>
+
+<script src="levels.js"></script>
+<script src="solver.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
